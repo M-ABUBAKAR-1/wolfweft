@@ -1,0 +1,13 @@
+name: Deploy to Vercel (manual)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Manual deployment reminder
+        run: |
+          echo "This repository is intended to be deployed via Vercel."
+          echo "Use Vercel's Git integration to deploy automatically."
