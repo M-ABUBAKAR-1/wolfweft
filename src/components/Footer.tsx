@@ -17,6 +17,7 @@ export default function Footer() {
               </div>
               <div>
                 <h3 className="text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                 <img src="/logo.png" alt="WolfWeft" className="w-6 h-6 filter brightness-0 invert" />
                   WolfWeft
                 </h3>
                 <p className="text-sm text-gray-500 dark:text-gray-400">

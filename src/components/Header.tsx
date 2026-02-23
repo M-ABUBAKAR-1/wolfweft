@@ -40,7 +40,7 @@ export default function Header() {
           {/* Logo & Brand */}
           <Link href="/" className="flex items-center space-x-3 group">
             <div className="w-10 h-10 bg-gradient-to-br rounded-lg flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow duration-300">
-              <img src="/logo.svg" alt="WolfWeft" className="w-14 h-14" />
+              <img src="/logo.png" alt="WolfWeft" className="w-14 h-14" />
             </div>
             <div className="hidden sm:block">
               <h1 className="text-2xl font-bold bg-gradient-to-r from-[#A8C0A0] to-[#3B3A9D] bg-clip-text text-transparent">
