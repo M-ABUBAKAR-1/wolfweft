@@ -17,9 +17,8 @@ export default function About() {
             </p>
           </div>
           <div className="bg-gray-200 dark:bg-gray-700 h-64 rounded-lg flex items-center justify-center">
-            <span className="text-gray-500">Brand Image Placeholder
-                <img src="public/logo.png" alt="" />
-            </span>
+            <span className="text-gray-500"><img src="/OIP.webp" alt="Brand Image" className="w-110  h-65 object-cover rounded-lg" /></span>
+            
           </div>
         </div>
 

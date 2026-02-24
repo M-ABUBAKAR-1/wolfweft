@@ -12,11 +12,11 @@ export default function Footer() {
           {/* Brand Section */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
-                <img src="/logo.png" alt="WolfWeft" className="w-6 h-6 filter brightness-0 invert" />
+              <div className="w-12 h-12 bg-gradient-to-br flex items-center justify-center">
+                <img src="/logo.png" alt="WolfWeft" className="w-6 h-6 " />
               </div>
               <div>
-                <h3 className="text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                <h3 className="text-xl font-bold bg-gradient-to-r">
                  <img src="/logo.png" alt="WolfWeft" className="w-6 h-6 filter brightness-0 invert" />
                   WolfWeft
                 </h3>

@@ -5,6 +5,8 @@ import { useSession } from 'next-auth/react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { User, Mail, Phone, MapPin, Edit, Save, X, ArrowLeft, AlertCircle } from 'lucide-react';
+import { CheckCircle } from "lucide-react";
+import React from "react";
 
 export default function Profile() {
   const { data: session, status, update } = useSession();
